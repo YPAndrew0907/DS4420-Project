@@ -14,7 +14,7 @@ python -m pip install jupyterlab ipykernel numpy==1.26.4 pandas==3.0.0 matplotli
 jupyter lab
 ```
 
-Open either notebook and select **Run All**. Both notebooks download data automatically and require internet access.
+Open either notebook and select Run All. Both notebooks download data automatically and require internet access.
 
 - [YFinance.ipynb](YFinance.ipynb) compares autoregression and a neural network for returns (Section 7) and trading ranges (Section 8).
 - [bayesian.ipynb](bayesian.ipynb) uses Bayesian regression to predict trading ranges. The last table shows results by stock.
